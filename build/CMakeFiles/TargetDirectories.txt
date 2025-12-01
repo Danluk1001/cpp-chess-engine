@@ -1,0 +1,3 @@
+C:/Users/Danlu/OneDrive/Documents/SWE Projects/ChessApp/build/CMakeFiles/ChessApp.dir
+C:/Users/Danlu/OneDrive/Documents/SWE Projects/ChessApp/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Danlu/OneDrive/Documents/SWE Projects/ChessApp/build/CMakeFiles/ZERO_CHECK.dir

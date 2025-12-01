@@ -1,0 +1,26 @@
+# Build artifacts
+/build/
+/out/
+/dist/
+/Debug/
+/Release/
+
+# Visual Studio / VSCode
+.vs/
+*.sln
+*.vcxproj*
+CMakeSettings.json
+
+# CMake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# vcpkg (if you keep it inside this folder)
+vcpkg/
+
+# OS files
+.DS_Store
+Thumbs.db

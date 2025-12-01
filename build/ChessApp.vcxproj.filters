@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Danlu\OneDrive\Documents\SWE Projects\ChessApp\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Danlu\OneDrive\Documents\SWE Projects\ChessApp\src\App.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Danlu\OneDrive\Documents\SWE Projects\ChessApp\src\GameState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Danlu\OneDrive\Documents\SWE Projects\ChessApp\src\ChessEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Danlu\OneDrive\Documents\SWE Projects\ChessApp\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{EEBB3FE1-5B50-377E-BD07-A3C6F840D183}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+^C:\USERS\DANLU\ONEDRIVE\DOCUMENTS\SWE PROJECTS\CHESSAPP\BUILD\CMAKEFILES\13D0DA3367E8F186D16B6EFD0041F011\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Danlu/OneDrive/Documents/SWE Projects/ChessApp" "-BC:/Users/Danlu/OneDrive/Documents/SWE Projects/ChessApp/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Danlu/OneDrive/Documents/SWE Projects/ChessApp/build/ChessApp.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
