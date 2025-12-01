@@ -10,7 +10,7 @@ Features
 - Hint button powered by the engine
 - Undo, New Game, move history, score panel
 
-![Screenshot](assets/screenshot.png)
+<img width="1202" height="832" alt="Screenshot 2025-12-01 113748" src="https://github.com/user-attachments/assets/850d2e02-5182-40f8-85b8-bbedf945ac72" />
 
 ## Build (Windows + vcpkg)
 
